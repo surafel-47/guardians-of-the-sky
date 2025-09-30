@@ -1,0 +1,304 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+  }
+
+  body {
+    overflow: hidden;
+
+  }
+
+
+
+  .muteBtn {
+    position: absolute;
+    z-index: 2000;
+    top: 20px;
+    right: 50px;
+    height: 50px;
+    width: 50px;
+    border-radius: 10px;
+    background-color: rgba(49, 0, 0, 0.313);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .scoreHeaderDiv {
+    position: absolute;
+    top: 0;
+    z-index: 500;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    height: 150px;
+    background-image: linear-gradient(to bottom,
+        rgba(0, 0, 0, 0.643),
+        rgba(255, 255, 255, 0));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .title {
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    color: wheat;
+    margin-bottom: 10px;
+    background-image: url(./assets/logoSmall.png);
+    background-repeat: no-repeat;
+    background-size: 50px;
+    width: 350px;
+    background-position: -0px +0px;
+  }
+
+  .scoreDisplay {
+    height: 200px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 5px;
+  }
+
+  .highestScore {
+    font-size: 24px;
+    color: #4d4d4d;
+  }
+
+
+  .playAreaContainer {
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+  }
+
+  .furthestBackground {
+    width: 100vw;
+    height: 100vh;
+    background: url("./assets/bg.jpg") repeat-x;
+    background-repeat: no-repeat;
+    background-size: 100vw 100vh;
+    filter: blur(0px);
+  }
+
+
+
+
+  #livesDisplay {
+    position: absolute;
+    left: 50px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgba(186, 185, 185, 0.26);
+
+  }
+
+
+
+
+  .joystick-container {
+    position: absolute;
+    bottom: 100px;
+    right: 100px;
+    width: 300px;
+    height: 300px;
+  }
+
+  .joystick-base {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: #dddddd5b;
+    border-radius: 50%;
+  }
+
+  .joystick-handle {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background-color: #777;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: transform 0.2s ease-out;
+  }
+
+
+
+
+  .player {
+    position: absolute;
+    bottom: 190px;
+    left: 155px;
+    width: 120px;
+    height: 120px;
+    transform-origin: bottom center;
+    z-index: 100;
+  }
+
+  .playerImg {
+    height: 100%;
+  }
+
+
+
+  .playerLegs {
+    position: absolute;
+    bottom: 100px;
+    left: 100px;
+    width: 200px;
+    /* background-color: #7777772a; */
+    z-index: 200;
+
+  }
+
+
+
+  .bullet {
+    z-index: 10;
+    position: absolute;
+    border-radius: 10px;
+    width: 70px;
+    height: 8px;
+    background-color: orange;
+    /* transition: transform 1s linear; */
+  }
+
+  .fireAnimation {
+    transform: rotate(100deg);
+    position: absolute;
+    right: -100px;
+    top: 40px;
+    width: 100px;
+    height: 100px;
+    /* background-color: rgba(0, 0, 0, 0.085); */
+  }
+
+
+
+
+
+
+
+  .obstaclePlaneContainer {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .planeImageArea {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .planeImg {
+    width: 100%;
+    height: auto;
+  }
+
+  .planeCollusionArea {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 50%;
+    height: 50%;
+    transform: translate(-50%, -50%);
+    /* background-color: #2b2b2b9b; */
+  }
+
+  .rocketFuel {
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    top: -10px;
+    right: -130px;
+    transform: rotate(80deg);
+    margin-right: 20px;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  .gameOverDiv {
+    position: absolute;
+    display: none;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #0000006b;
+    z-index: 2000;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(15px);
+  }
+
+  .restart {
+    animation: glow 0.5s infinite alternate;
+    /* Make the restart text glow */
+  }
+
+  @keyframes glow {
+    from {
+      text-shadow: 0 0 10px #000000, 0 0 20px #00fff2, 0 0 30px #00fff2;
+      /* Shadow effect */
+    }
+
+    to {
+      text-shadow: 0 0 20px #ffffff, 0 0 30px #00fff2, 0 0 60px #00fff2;
+      /* Glow effect */
+    }
+  }
+
+  .gameOverDiv>div {
+    text-align: center;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+
+  .gameOverDiv .logo img {
+    width: 400px;
+  }
+
+  .gameOver {
+    font-size: 55px;
+  }
+
+  .yourScore {
+    font-size: 25px;
+    /* Adjust font size as needed */
+    margin-bottom: 10px;
+    /* Add margin bottom for spacing */
+  }
+
+  .restart {
+    font-size: 25px;
+    /* Adjust font size as needed */
+  }
