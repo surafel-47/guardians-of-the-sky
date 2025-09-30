@@ -31,5 +31,3 @@ Fly, shoot, and survive to achieve the highest score! ⚡
 - [Lottie.js](https://airbnb.io/lottie/)  
 
 ---
-
-## 📂 Project Structure
